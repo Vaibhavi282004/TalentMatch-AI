@@ -3,3 +3,5 @@ pdfplumber
 scikit-learn
 pandas
 sentence-transformers
+gunicorn
+whitenoise
