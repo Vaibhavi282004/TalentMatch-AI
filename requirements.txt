@@ -1,3 +1,5 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
 django>=5.0
 pdfplumber
 scikit-learn
